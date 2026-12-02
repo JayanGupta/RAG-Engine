@@ -1,10 +1,5 @@
 <div align="center">
-
-<!-- Animated Typing Header -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=true&width=900&height=95&lines=Modular+RAG+Engine+%E2%80%A2+Built+from+Scratch;Hybrid+Search+%E2%80%A2+Dense+Embeddings+%2B+BM25;Reciprocal+Rank+Fusion+%2B+RAG+Evaluation" alt="Typing SVG" /></a>
-
-<br/>
-
+    
 <!-- Animated Wave Banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:00d9ff&height=220&section=header&text=RAG%20Engine&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Production-Grade%20Hybrid%20Retrieval-Augmented%20Generation%20System&descSize=18&descAlignY=55&descColor=58a6ff" width="100%"/>
 
